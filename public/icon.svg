@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1e1010" />
+      <stop offset="55%" stop-color="#0c0707" />
+      <stop offset="100%" stop-color="#050505" />
+    </radialGradient>
+    <radialGradient id="eyeGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff3322" stop-opacity="0.9" />
+      <stop offset="40%" stop-color="#aa1111" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#330000" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="metal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d4af37" />
+      <stop offset="50%" stop-color="#aa8020" />
+      <stop offset="100%" stop-color="#4a3008" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="512" height="512" fill="url(#bgGrad)" rx="96" />
+
+  <!-- Outer blood vignetted ring -->
+  <circle cx="256" cy="256" r="220" fill="none" stroke="#7a1818" stroke-width="3" stroke-opacity="0.35" stroke-dasharray="14 10" />
+  <circle cx="256" cy="256" r="185" fill="url(#eyeGlow)" />
+
+  <!-- Gaping Eerie Eyes Silhouette -->
+  <!-- Left Eye -->
+  <ellipse cx="190" cy="210" rx="42" ry="46" fill="#000000" stroke="#881a1a" stroke-width="2" />
+  <ellipse cx="190" cy="210" rx="30" ry="34" fill="#080303" />
+  <circle cx="182" cy="198" r="8" fill="#ffffff" fill-opacity="0.75" />
+  <circle cx="196" cy="216" r="3" fill="#ff4444" fill-opacity="0.8" />
+
+  <!-- Right Eye -->
+  <ellipse cx="322" cy="210" rx="42" ry="46" fill="#000000" stroke="#881a1a" stroke-width="2" />
+  <ellipse cx="322" cy="210" rx="30" ry="34" fill="#080303" />
+  <circle cx="314" cy="198" r="8" fill="#ffffff" fill-opacity="0.75" />
+  <circle cx="328" cy="216" r="3" fill="#ff4444" fill-opacity="0.8" />
+
+  <!-- Eerie Creepy Smile Arc -->
+  <path d="M 160 300 Q 256 385 352 300 Q 256 350 160 300 Z" fill="#040202" stroke="#661111" stroke-width="2" />
+  <!-- Stitched / Needle Teeth Marks -->
+  <path d="M 185 308 L 190 322 M 215 318 L 218 335 M 245 324 L 246 342 M 270 324 L 269 342 M 298 318 L 295 335 M 325 308 L 320 322" stroke="#992222" stroke-width="2.5" stroke-linecap="round" />
+
+  <!-- Crossed Antique Key & Pistol Silhouette in foreground -->
+  <g transform="translate(256, 415) scale(0.85)">
+    <!-- Barrel & Slide of Pistol -->
+    <rect x="-65" y="-18" width="60" height="18" rx="2" fill="#2a2826" stroke="#4a443e" stroke-width="1.5" />
+    <rect x="-35" y="-2" width="22" height="34" rx="3" transform="rotate(-18 -35 -2)" fill="#1c1612" stroke="#3a2e22" stroke-width="1.5" />
+    <!-- Trigger Guard -->
+    <path d="M -25 0 Q -15 8 -18 18" fill="none" stroke="#554e46" stroke-width="2" />
+    
+    <!-- Skeleton Key crossing -->
+    <circle cx="38" cy="18" r="14" fill="none" stroke="url(#metal)" stroke-width="4" />
+    <rect x="2" y="-18" width="5" height="32" fill="url(#metal)" transform="rotate(-40 2 -18)" />
+  </g>
+
+  <!-- Title Monogram / Text -->
+  <text x="256" y="475" text-anchor="middle" font-family="'Cinzel', serif, system-ui" font-size="22" font-weight="700" letter-spacing="4" fill="#cfc4b0">THE LAST NIGHT</text>
+</svg>

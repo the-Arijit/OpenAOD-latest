@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    --font-display: 'Cinzel', Georgia, serif;
+    --font-serif: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    overscroll-behavior: none;
+    touch-action: none;
+    background-color: #080908;
+    color: #e6e1d8;
+    font-family: var(--font-sans);
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.scroll-touch {
+  touch-action: pan-y;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+.font-mono-nums {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom restrained horror slider */
+input[type='range'].horror-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  background: rgba(230, 225, 216, 0.16);
+  border-radius: 2px;
+  outline: none;
+  touch-action: pan-x;
+}
+
+input[type='range'].horror-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 2px;
+  background: #c9bca6;
+  border: 1px solid #080908;
+  cursor: pointer;
+  transition: background-color 150ms ease, transform 150ms ease;
+}
+
+input[type='range'].horror-slider::-webkit-slider-thumb:hover {
+  background: #e6e1d8;
+  transform: scale(1.1);
+}
+
+@keyframes subtleFlicker {
+  0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% {
+    opacity: 1;
+  }
+  20%, 24%, 55% {
+    opacity: 0.72;
+  }
+}
+
+.title-flicker {
+  animation: subtleFlicker 7s infinite;
+}
+
+/* Subtle vignette overlay */
+.horror-vignette {
+  background: radial-gradient(
+    ellipse at center,
+    rgba(8, 9, 8, 0) 48%,
+    rgba(5, 6, 5, 0.62) 86%,
+    rgba(2, 3, 2, 0.92) 100%
+  );
+}
