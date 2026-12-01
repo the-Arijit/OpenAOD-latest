@@ -1,0 +1,6 @@
+{
+  "name": "The Last Night",
+  "description": "A first-person 3D survival horror game set inside an abandoned mansion patrolled by The Caretaker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

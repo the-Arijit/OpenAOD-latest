@@ -1,0 +1,16 @@
+{
+  "appId": "com.blackwood.thelastnight",
+  "appName": "The Last Night",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "backgroundColor": "#080908",
+  "android": {
+    "backgroundColor": "#080908",
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
