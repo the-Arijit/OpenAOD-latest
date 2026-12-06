@@ -1,20 +1,157 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# ✨ OpenAOD
+### The Ultimate Open-Source Always-On Display for Android
 
-# Run and deploy your AI Studio app
+**OpenAOD** is an ambitious, customizable, and battery-conscious Always-On Display application designed to bring a beautiful ambient display experience to Android smartphones and custom ROMs.
 
-This contains everything you need to run your app locally.
+Inspired by the clean aesthetics of Pixel, Samsung One UI, and Nothing OS, OpenAOD aims to combine elegant design, intelligent automation, and powerful customization in one open-source Android project.
 
-View your app in AI Studio: https://ai.studio/apps/2dc9fd19-b0fa-4c97-b82f-e7c385885d75
+---
 
-## Run Locally
+## 🌟 Features
 
-**Prerequisites:**  Node.js
+### 🕒 Smart Clock System
+- Modern digital clock.
+- Minimalist clock designs.
+- Analog clock styles.
+- Automatic system time synchronization.
+- 12-hour and 24-hour formats.
+- Custom fonts, sizes, and colors.
+- Automatic date and weekday display.
 
+### 🔋 Real-Time Battery Information
+- Actual device battery percentage.
+- Charging and discharging detection.
+- Charging status indicators.
+- Automatic battery updates.
+- Battery-aware display behavior.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+### 🎵 Intelligent Music Integration
+- Automatic music detection.
+- Real song title and artist information.
+- Album artwork support.
+- Play and pause controls.
+- Previous and next track controls.
+- Automatically hide the music section when playback is inactive.
+- Intelligent automatic layout adjustment.
+
+### 🔔 Smart Notifications
+- Notification icons.
+- Notification counts.
+- App-specific notification customization.
+- Optional notification previews.
+- Privacy-conscious notification handling.
+
+### 🎨 Advanced Customization
+- Multiple clock styles.
+- Custom typography.
+- Adjustable colors.
+- Widget positioning.
+- Personalized AOD layouts.
+- Live customization preview.
+
+### ⚡ Battery Optimization
+- AMOLED-friendly true-black interface.
+- Burn-in protection.
+- Intelligent display scheduling.
+- Battery-aware operating modes.
+- Lightweight rendering.
+- Reduced unnecessary background activity.
+
+### 📱 Android & Custom ROM Support
+Designed with compatibility in mind for:
+- Stock Android.
+- LineageOS.
+- Evolution X.
+- crDroid.
+- Pixel-based custom ROMs.
+- Other compatible Android ROMs.
+
+**Note:** Actual screen-off AOD functionality and advanced system integration depend on device hardware, Android version, ROM implementation, and available permissions.
+
+---
+
+## 🎯 Our Mission
+
+Our mission is to build a beautiful, reliable, and accessible open-source Always-On Display experience for the Android community.
+
+We want users to enjoy premium ambient display customization without unnecessary battery consumption, intrusive advertisements, or privacy compromises.
+
+---
+
+## 🛠️ Technology Stack
+
+The intended development stack includes:
+
+- Kotlin
+- Android SDK
+- Jetpack Compose
+- Material 3
+- Android BatteryManager
+- MediaSession APIs
+- NotificationListenerService
+- SensorManager
+- Android DataStore
+
+---
+
+## 🔒 Privacy First
+
+OpenAOD aims to respect user privacy.
+
+- No unnecessary data collection.
+- No hidden tracking.
+- Transparent permission requests.
+- No unnecessary internet access.
+- Local-first customization settings.
+
+---
+
+## 📸 Screenshots
+
+Screenshots and demonstrations will be added as development progresses.
+
+---
+
+## 🚀 Project Status
+
+**Development: In Progress**
+
+OpenAOD is an evolving open-source project. Features, compatibility, and functionality are being developed and tested.
+
+Contributions, bug reports, suggestions, and feedback are welcome!
+
+---
+
+## 🤝 Contributing
+
+Want to improve OpenAOD?
+
+1. Fork this repository.
+2. Create a feature branch.
+3. Make your improvements.
+4. Test your changes.
+5. Submit a Pull Request.
+
+Help us make Android ambient displays better!
+
+---
+
+## 📜 License
+
+This project is intended to use the **Apache License 2.0**.
+
+See the LICENSE file for details.
+
+---
+
+## ⭐ Support the Project
+
+If you like OpenAOD:
+
+- Star this repository.
+- Report bugs.
+- Suggest new features.
+- Contribute code.
+- Share the project with the Android community.
+
+**OpenAOD — Your Display. Your Style. Your Android.**
