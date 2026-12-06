@@ -9,6 +9,11 @@ Inspired by the clean aesthetics of Pixel, Samsung One UI, and Nothing OS, OpenA
 
 ## 🌟 Features
 
+, ✅🥳OpenAOD now includes 12 auto-resizing flagship clock styles, 6 famous-device Song Ambient modes, and 6 charging animations wired to live Android system APIs:
+🌟12 Flagship Clock Styles (Auto-Resizing): Pixel Thin, Neon Inline (triple-stripe dual-tone), Rotary Dial, Dual Outline, HyperOS Glow Card, Radar Concentric Dial, Pixel 10 Bold, Samsung One UI Petal Analog, Triple Concentric Outline, Pixel Chunky Blob Overlap, Vertical Mantra, and Nothing 5x7 Dot-Matrix, paired with 7 bundled Google Fonts (Outfit, Space Grotesk, JetBrains Mono, Syne, Fredoka, Tourney, Plus Jakarta Sans) and a scale slider in Clock Studio.
+6 Song Ambient Styles & Edge Glow: Connected to Android MediaSessionManager (with album-art dominant color extraction and Play/Pause/Next/Prev controls) featuring HyperOS Ambient, Pixel Now Playing, Apple StandBy Vinyl, One UI Now Bar, Nothing Dot Wave, and Edge Spectrum Aura, plus a Studio Preview Song toggle.
+6 Charging Animations: SuperVOOC Vortex, One UI Ripple, HyperOS Liquid Orb, MagSafe Emerald Ring, Nothing Dot Meter, and Pixel Edge Pulse, driven by live BatteryManager percentage, charging source, temperature, and charge ETA, plus a Studio Preview Charge toggle.
+
 ### 🕒 Smart Clock System
 - Modern digital clock.
 - Minimalist clock designs.
